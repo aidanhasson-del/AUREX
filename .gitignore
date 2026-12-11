@@ -1,0 +1,77 @@
+# Private review and staging
+/_review/
+/incoming-media/
+/PROJECT_STATUS_NOTES.txt
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+*.local.json
+*.local.yaml
+*.local.yml
+/local-config/
+/private/
+/personal-data/
+/health-exports/
+/camera-recordings/
+/raw-recordings/
+/temporary-exports/
+# Data and models
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.log
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.ggml
+*.ckpt
+*.h5
+*.joblib
+*.pkl
+*.pickle
+/models/
+/logs/
+# Development and OS files
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+~$*
+# Raw recordings; approved still images and GIFs remain visible
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.ogg
+
+# Owner-supplied contact notes
+/CREATOR_INFO.txt
