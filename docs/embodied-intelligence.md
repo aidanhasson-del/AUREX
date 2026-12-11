@@ -21,8 +21,6 @@ Supplied screenshots show ARIA, VERA, and SENTINEL as distinct abstract agent pr
 
 No digital-human avatar, facial-expression, viseme, or Unity experiment was verified in the inspected materials. Those capabilities are separate from the existing abstract visuals.
 
-[AIDAN: IDENTIFY ANY WORKING DIGITAL-HUMAN EXPERIMENT, ITS LIMITATIONS, AND APPROVED MEDIA.]
-
 ## Research direction
 
 The intended avatar would be controlled by models and behavior systems rather than operate as prerecorded video. Potential experiments include blinking, expressions, visemes, attention, and head movement, with Unity as a possible integration environment.
