@@ -15,11 +15,11 @@ AUREX explores a persistent digital presence connecting environmental interpreta
 
 ## Current visual presence
 
-Supplied screenshots show ARIA, VERA, and SENTINEL as distinct abstract agent presentations, including an ARIA thinking state and multiple themes. This is current interface work. Static screenshots do not independently establish animation timing or model-driven behavior.
+The interface presents ARIA, VERA, and SENTINEL through distinct abstract visuals, including an ARIA thinking state and multiple themes. These visuals are separate from the planned model-driven avatar behavior.
 
 ## Digital-human experiments
 
-No digital-human avatar, facial-expression, viseme, or Unity experiment was verified in the inspected materials. Those capabilities are separate from the existing abstract visuals.
+Digital-human avatars, facial expressions, visemes, and Unity integration remain exploratory directions, separate from the existing abstract visuals.
 
 ## Research direction
 

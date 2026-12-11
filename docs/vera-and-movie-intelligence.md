@@ -8,9 +8,9 @@ The movie intelligence is discussed in further detail in an additional repositor
 
 ## Existing prototype scope
 
-Implementation evidence connects VERA conversation with movie logging and recommendation tools. A separate Movie Intelligence interface presents recommendations, viewing history, and preference predictions. Supporting work includes metadata retrieval, local record storage, feature processing, a model-training path, rating prediction, and candidate ranking.
+VERA connects conversation with movie logging and recommendation tools. A separate Movie Intelligence interface presents recommendations, viewing history, and preference predictions. Supporting work includes metadata retrieval, local record storage, feature processing, a model-training path, rating prediction, and candidate ranking.
 
-This is more than a planned interface section. The implementation and supplied screenshots support describing an integrated prototype, while current runtime reliability remains unverified by this review.
+VERA and Movie Intelligence form an integrated prototype. End-to-end reliability remains an area for development.
 
 | Responsibility | Prototype direction |
 | --- | --- |

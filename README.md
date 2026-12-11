@@ -15,7 +15,7 @@ The recording offers a visual introduction to the project. Features described as
 ## Documentation
 
 - [Architecture overview](docs/architecture-overview.md)
-- [Capabilities and evidence](docs/current-capabilities.md)
+- [Current capabilities](docs/current-capabilities.md)
 - [Roadmap](docs/roadmap.md)
 - [Local-first privacy](docs/local-first-privacy.md)
 - [ARIA and SENTINEL](docs/aria-and-sentinel.md)
@@ -84,13 +84,13 @@ Scheduling and action experiments provide an early foundation. The longer-term p
 
 ### Embodied Avatar
 
-A persistent digital-human or android representation is a research direction for AUREX. Planned exploration includes model-driven behavior, attention, facial expression, blinking, visemes, and head movement. Unity integration is a possible development path. These avatar capabilities are not presented here as verified implementations.
+A persistent digital-human or android representation is a research direction for AUREX. Planned exploration includes model-driven behavior, attention, facial expression, blinking, visemes, and head movement. Unity integration is a possible development path. These avatar capabilities remain planned.
 
 ## Current Capabilities
 
-The available project materials support the following areas of implementation and prototype work. Their presence in the private project does not establish production readiness or independently verified runtime behavior.
+AUREX is under active development. The following table describes current features, working prototypes, and capabilities in development. Completeness and reliability vary.
 
-| Area | Evidence-supported scope |
+| Area | Current scope |
 | --- | --- |
 | Local AI | Ollama-based language-model integration and conversational ARIA, VERA work. |
 | VERA and Movie Intelligence | Leisure conversation, movie logging, personalized preference predictions, and ranked recommendations in a dedicated interface. |
@@ -128,7 +128,7 @@ AUREX is designed to keep intelligence and sensitive context close to the user. 
 | Internet tools | Explicit online access | Retrieve information such as search results or weather when requested. |
 | Streaming and wearable integrations | May require online services | Access provider-dependent features or synchronization when approved. |
 
-The intended policy is to send only the information required for an approved external request. Permissioned tool use, modular integrations, privacy, and user ownership guide the design. Streaming, wearable support, and other examples in this table describe possible connectivity needs rather than verified integrations.
+The intended policy is to send only the information required for an approved external request. Permissioned tool use, modular integrations, privacy, and user ownership guide the design. Streaming, wearable support, and other examples in this table describe possible connectivity needs rather than completed integrations.
 
 ## Automation Vision
 
@@ -152,22 +152,22 @@ The intended avatar would respond through models and behavior systems rather tha
 
 ## Project Status
 
-Status labels describe the available evidence conservatively. This overview does not report runtime testing, benchmark results, or independent validation.
+The following table distinguishes working features, prototypes, capabilities in development, and planned work. AUREX remains a research project; no benchmark results are reported here.
 
 | Status | Scope | Qualification |
 | --- | --- | --- |
-| Recorded demonstration | Linked AUREX video | A creator-supplied recording is available above. |
-| Prototype | ARIA conversation, local inference, tool selection, lighting, search, voice output, interface themes, and scheduling | Implementation materials support describing these as prototype work; completeness and reliability vary. |
-| Creator-confirmed working | VERA movie logging/recommendations and ARIA morning briefings | Confirmed in project status notes; not independently runtime-tested during documentation review. |
-| In development | SENTINEL and environmental perception | Vision-related experiments exist; broader monitoring and spatial intelligence remain unfinished. |
-| Planned / not verified | Persistent memory and unified environmental state | Design goals; a complete end-to-end implementation is not established by this review. |
+| Prototype | Linked AUREX video | The recording introduces the project and its interface. |
+| Prototype | ARIA conversation, local inference, tool selection, lighting, search, voice output, interface themes, and scheduling | These features are prototypes; completeness and reliability vary. |
+| Working | VERA movie logging/recommendations and ARIA morning briefings | These workflows are working within the evolving AUREX platform. |
+| In Development | SENTINEL and environmental perception | Vision-related experiments exist; broader monitoring and spatial intelligence remain unfinished. |
+| Planned | Persistent memory and unified environmental state | Design goals beyond the current conversation buffers and observation history. |
 | Planned | Natural-language automation drafting with validation, approval, logging, and versioning | The full automation lifecycle is a future platform goal. |
-| Planned / exploratory | Embodied avatar and Unity integration | A development direction, not a verified current capability. |
+| Planned | Embodied avatar and Unity integration | An exploratory development direction. |
 | Planned | Predictive and adaptive world models | Long-term research direction without claimed results. |
 
 ## Technology Areas
 
-The private project materials support work with **Python, FastAPI, Ollama, SQLite, local language models, web technologies, Govee integration, computer vision, and voice-output experiments**.
+AUREX development uses **Python, FastAPI, Ollama, SQLite, local language models, web technologies, Govee integration, computer vision, and voice-output experiments**.
 
 **Unity-based embodiment** is a proposed direction. Persistent memory, richer environmental models, and a deterministic automation lifecycle will require further engineering. Naming a technology or research area here does not imply a completed integration.
 
@@ -186,11 +186,11 @@ Stages organize direction, with no assigned dates or implication that earlier st
 | 7. SENTINEL | Develop contextual monitoring and spatial understanding. |
 | 8. Predictive and adaptive world models | Evaluate narrow research questions about anticipation and adaptation. |
 
-See [current capabilities](docs/current-capabilities.md) for evidence-supported status.
+See [current capabilities](docs/current-capabilities.md) for current feature status.
 
 ## Repository Purpose
 
-This repository serves as project documentation, a public development journal, a demonstration archive, and a high-level record of system architecture and research direction. The initial content is this overview; additional reviewed updates may be added over time.
+This repository serves as project documentation, a public development journal, a demonstration archive, and a high-level record of system architecture and research direction. The initial content is this overview; additional project updates may be added over time.
 
 Private source code, model files, credentials, home configuration, personal data, and security-sensitive implementation details are intentionally excluded. This is a documentation and showcase repository and does not distribute the AUREX application or grant access to its private implementation.
 
