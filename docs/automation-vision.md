@@ -14,4 +14,3 @@ The engine should execute approved rules rather than allow unrestricted model-im
 
 Rule rollback does not guarantee reversal of physical actions already taken.
 
-[AIDAN: CONFIRM IMPLEMENTED VALIDATION, PREVIEW, TESTING, APPROVAL, EXECUTION, LOGGING, VERSIONING, AND ROLLBACK STEPS.]
